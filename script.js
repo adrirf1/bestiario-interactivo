@@ -12,6 +12,13 @@ const criaturas = [
     elemento: "Agua",
     descripcion: "Medusa flotante que ilumina cuevas subterráneas con su brillo azulado.",
     poder: 70
+  },
+	  {
+    nombre: "Umbragato",
+    emoji: "🌑🐱",
+    elemento: "Sombra",
+    descripcion: "Un felino invisible que solo se deja ver bajo la luz de la luna llena.",
+    poder: 92
   }
 ];
 
