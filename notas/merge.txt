@@ -1,1 +1,2 @@
 ﻿Linea 1 de prueba merge
+Linea 2 de prueba merge
