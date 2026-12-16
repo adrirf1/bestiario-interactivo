@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Bestiario Interactivo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🐉 El Bestiario Interactivo</h1>
+    <p>Enciclopedia de criaturas fantásticas — Proyecto para dominar GitHub</p>
+  </header>
+
+  <main>
+    <section class="controles">
+      <input type="text" id="buscador" placeholder="Buscar criatura..." />
+      <select id="filtro-elemento">
+        <option value="todos">Todos los elementos</option>
+        <option value="Fuego">🔥 Fuego</option>
+        <option value="Agua">💧 Agua</option>
+        <option value="Sombra">🌑 Sombra</option>
+        <option value="Bosque">🌿 Bosque</option>
+      </select>
+    </section>
+
+    <section id="lista-criaturas" class="grid"></section>
+  </main>
+
+  <footer>
+    <p>Hecho practicando Git y GitHub 🚀</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
